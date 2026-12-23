@@ -1,0 +1,16 @@
+{
+  "name": "nishan-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build --config ../vite.probe.config.ts",
+    "dev": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "typescript": "^7.1.2",
+    "wrangler": "^4.177.0"
+  }
+}

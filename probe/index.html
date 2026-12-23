@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>نيشان: اختبار الاتصال</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>اختبار الاتصال</h1>
+      <p>بيشوف هل نتك وجهازك يستحملوا «نيشان» أونلاين. بياخد حوالي دقيقة ونص. الفيديو بيروح لسيرفر الاختبار ويرجعلك إنت بس، ومابيتسجلش.</p>
+      <form id="form">
+        <label>اسمك<input id="name" maxlength="20" required /></label>
+        <label>
+          النت
+          <select id="network">
+            <option>واي فاي</option>
+            <option>باقة موبايل</option>
+            <option>كابل</option>
+          </select>
+        </label>
+        <button id="run">ابدأ الاختبار</button>
+      </form>
+      <p id="problem" role="alert" hidden></p>
+      <ol id="steps"></ol>
+      <section id="done" hidden>
+        <h2 id="verdict"></h2>
+        <button id="copy">انسخ النتيجة</button>
+        <textarea id="report" readonly rows="14" aria-label="النتيجة"></textarea>
+      </section>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

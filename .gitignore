@@ -5,3 +5,6 @@ dist
 .env*
 .vercel
 test-results
+.dev.vars*
+.wrangler/
+server/public
